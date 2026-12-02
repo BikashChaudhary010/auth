@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2edff">
+    <title>Welcome | Auth Studio</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <div class="shape shape-one" aria-hidden="true"></div>
+      <div class="shape shape-two" aria-hidden="true"></div>
+      <div class="shape shape-three" aria-hidden="true"></div>
+
+      <section class="auth-card" aria-label="Account access">
+        <nav class="tabs" aria-label="Account options">
+          <button class="tab active" id="signin-tab" type="button" aria-selected="true">Sign In</button>
+          <button class="tab" id="signup-tab" type="button" aria-selected="false">Sign Up</button>
+        </nav>
+
+        <section class="view active" id="signin-view" aria-labelledby="signin-heading">
+          <div class="hero-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path d="M32 17c-8-7-17-7-25-3v34c8-4 17-4 25 3m0-34c8-7 17-7 25-3v34c-8-4-17-4-25 3m0-34v34" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M53 8v9m-4.5-4.5h9M57 23v6m-3-3h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h1 id="signin-heading">Learn. Create. <span>Grow.</span></h1>
+          <p class="subtitle">Sign in to continue your learning journey</p>
+
+          <form id="login-form" class="form">
+            <label class="input-wrap">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <input name="email" type="email" placeholder="Enter your registered email address" required autocomplete="email" aria-label="Registered email address">
+            </label>
+            <label class="input-wrap">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              <input id="login-password" name="password" type="password" placeholder="Password" required autocomplete="current-password" aria-label="Password">
+              <button class="toggle-password" type="button" data-password="login-password" aria-label="Show password"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="eye-slash" d="m3 3 18 18"/></svg></button>
+            </label>
+            <button class="text-link forgot-link" id="forgot-link" type="button">Forgot Password?</button>
+            <button class="primary-button" type="submit">Sign In</button>
+          </form>
+
+          <p class="switch-copy">Don’t have an account? <button class="text-link" type="button" data-switch="signup">Sign Up</button></p>
+        </section>
+
+        <section class="view" id="signup-view" aria-labelledby="signup-heading" hidden>
+          <div class="hero-icon person-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <circle cx="25" cy="19" r="10" stroke="currentColor" stroke-width="4"/>
+              <path d="M7 52c0-10 8-17 18-17 5 0 9 1 12 4" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="47" cy="44" r="11" fill="white" stroke="currentColor" stroke-width="4"/>
+              <path d="M47 38v12m-6-6h12" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h1 id="signup-heading">Create Your <span>Account</span></h1>
+          <p class="subtitle">Join us and start your learning journey</p>
+
+          <form id="register-form" class="form">
+            <label class="input-wrap">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3-7 8-7s8 3 8 7"/></svg>
+              <input name="fullName" placeholder="Full Name" required autocomplete="name" aria-label="Full name">
+            </label>
+            <label class="input-wrap">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <input name="email" type="email" placeholder="Email Address" required autocomplete="email" aria-label="Email address">
+            </label>
+            <label class="input-wrap">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              <input id="signup-password" name="password" type="password" placeholder="Password (at least 8 characters)" minlength="8" required autocomplete="new-password" aria-label="Password">
+              <button class="toggle-password" type="button" data-password="signup-password" aria-label="Show password"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="eye-slash" d="m3 3 18 18"/></svg></button>
+            </label>
+            <label class="input-wrap">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              <input id="confirm-password" name="confirmPassword" type="password" placeholder="Confirm Password" minlength="8" required autocomplete="new-password" aria-label="Confirm password">
+              <button class="toggle-password" type="button" data-password="confirm-password" aria-label="Show password"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="eye-slash" d="m3 3 18 18"/></svg></button>
+            </label>
+            <button class="primary-button" type="submit">Create Account</button>
+          </form>
+          <p class="switch-copy">Already have an account? <button class="text-link" type="button" data-switch="signin">Sign In</button></p>
+        </section>
+
+        <section class="view" id="forgot-view" aria-labelledby="forgot-heading" hidden>
+          <button class="back-link" type="button" data-switch="signin"><span aria-hidden="true">←</span> Back to Sign In</button>
+
+          <section class="reset-step active" id="request-otp-step" aria-labelledby="forgot-heading">
+            <div class="hero-icon security-illustration" aria-hidden="true">
+              <svg viewBox="0 0 100 100" fill="none"><path d="M50 10 79 22v23c0 21-12 35-29 44C33 80 21 66 21 45V22L50 10Z" fill="#7042FF" fill-opacity=".14" stroke="#6635F4" stroke-width="4"/><path d="M38 45v-8a12 12 0 0 1 24 0v8m-27 0h30v22H35V45Z" stroke="#6635F4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="55" r="3" fill="#6635F4"/><path d="M50 58v4" stroke="#6635F4" stroke-width="3" stroke-linecap="round"/></svg>
+            </div>
+            <h1 id="forgot-heading">Forgot <span>Password?</span></h1>
+            <p class="subtitle">Please enter your registered email address to receive a reset code</p>
+
+            <form id="forgot-form" class="form">
+              <label class="input-wrap">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+                <input name="email" type="email" placeholder="Email Address" required autocomplete="email" aria-label="Email address">
+              </label>
+              <button class="primary-button" type="submit">Send Reset Code</button>
+            </form>
+          </section>
+
+          <section class="reset-step" id="verify-otp-step" aria-labelledby="verify-heading" hidden>
+            <div class="hero-icon security-illustration" aria-hidden="true">
+              <svg viewBox="0 0 100 100" fill="none"><path d="M6 38 50 57l44-19v40a7 7 0 0 1-7 7H13a7 7 0 0 1-7-7V38Z" fill="#7042FF" stroke="#6635F4" stroke-width="4" stroke-linejoin="round"/><path d="M7 39 50 63l43-24" stroke="#9878FF" stroke-width="3" stroke-linejoin="round"/><rect x="17" y="18" width="66" height="43" rx="8" fill="white" stroke="#8A62FF" stroke-width="3"/><path d="m50 25 11 5v9c0 8-4 13-11 17-7-4-11-9-11-17v-9l11-5Z" fill="#6534F5"/><rect x="46.5" y="36" width="7" height="8" rx="1.5" fill="white"/><path d="M48 36v-2a2 2 0 0 1 4 0v2" stroke="white" stroke-width="2"/></svg>
+            </div>
+            <h1 id="verify-heading">Forgot <span>Password?</span></h1>
+            <p class="subtitle">Enter the 6-digit code sent to your registered email address</p>
+            <form id="verify-otp-form" class="form">
+              <div class="otp-inputs" role="group" aria-label="6-digit verification code">
+                <input class="otp-digit" data-otp-digit inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="—" aria-label="OTP digit 1" required>
+                <input class="otp-digit" data-otp-digit inputmode="numeric" maxlength="1" placeholder="—" aria-label="OTP digit 2" required>
+                <input class="otp-digit" data-otp-digit inputmode="numeric" maxlength="1" placeholder="—" aria-label="OTP digit 3" required>
+                <input class="otp-digit" data-otp-digit inputmode="numeric" maxlength="1" placeholder="—" aria-label="OTP digit 4" required>
+                <input class="otp-digit" data-otp-digit inputmode="numeric" maxlength="1" placeholder="—" aria-label="OTP digit 5" required>
+                <input class="otp-digit" data-otp-digit inputmode="numeric" maxlength="1" placeholder="—" aria-label="OTP digit 6" required>
+              </div>
+              <div class="otp-resend-row">
+                <button class="text-link resend-link" id="resend-code" type="button" disabled>
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 7v5h-5M4.8 9A7.5 7.5 0 0 1 18 6l2 2M4 17v-5h5m10.2 3A7.5 7.5 0 0 1 6 18l-2-2"/></svg>
+                  Resend Code
+                </button>
+                <span class="otp-divider" aria-hidden="true">|</span>
+                <span class="otp-timer"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><span id="otp-countdown">02:00</span></span>
+              </div>
+              <button class="primary-button" type="submit">Verify OTP</button>
+            </form>
+            <div class="try-again">
+              <span></span>
+              <p>Didn't receive the code?</p>
+              <span></span>
+              <button class="text-link" id="try-again" type="button">Try again</button>
+            </div>
+          </section>
+
+          <section class="reset-step" id="new-password-step" aria-labelledby="new-password-heading" hidden>
+            <div class="hero-icon security-illustration verified-illustration" aria-hidden="true">
+              <svg viewBox="0 0 100 100" fill="none"><path d="M50 9 79 21v24c0 21-12 36-29 45C33 81 21 66 21 45V21L50 9Z" fill="#7042FF" fill-opacity=".16" stroke="#6635F4" stroke-width="4"/><path d="M38 46v-9a12 12 0 0 1 24 0v9m-27 0h30v22H35V46Z" stroke="#6635F4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="56" r="3" fill="#6635F4"/><path d="M50 59v4" stroke="#6635F4" stroke-width="3" stroke-linecap="round"/><circle cx="75" cy="72" r="16" fill="#39A852" stroke="white" stroke-width="4"/><path d="m68 72 5 5 10-11" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h1 id="new-password-heading">OTP <span>Verified!</span></h1>
+            <p class="subtitle">Now set your new password</p>
+
+            <form id="reset-password-form" class="form">
+              <label class="input-wrap">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                <input id="new-password" name="password" type="password" minlength="8" placeholder="New Password" required autocomplete="new-password" aria-label="New password">
+                <button class="toggle-password" type="button" data-password="new-password" aria-label="Show password"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="eye-slash" d="m3 3 18 18"/></svg></button>
+              </label>
+              <label class="input-wrap">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                <input id="confirm-new-password" name="confirmPassword" type="password" minlength="8" placeholder="Confirm Password" required autocomplete="new-password" aria-label="Confirm password">
+                <button class="toggle-password" type="button" data-password="confirm-new-password" aria-label="Show password"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="eye-slash" d="m3 3 18 18"/></svg></button>
+              </label>
+              <button class="primary-button" type="submit">Reset Password</button>
+            </form>
+            <div class="safety-note"><span></span>Your account is safe with us<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg><span></span></div>
+          </section>
+        </section>
+
+        <section class="account-panel" id="account-panel" hidden>
+          <p class="account-heading">You’re signed in</p>
+          <p class="subtitle">Your account actions</p>
+          <div class="account-actions">
+            <button class="secondary-button" id="profile-button" type="button">Open profile</button>
+            <button class="secondary-button" id="refresh-button" type="button">Refresh session</button>
+            <button class="secondary-button" id="logout-button" type="button">Sign out</button>
+          </div>
+        </section>
+
+        <p id="output" class="status" role="status" aria-live="polite"></p>
+      </section>
+      <p class="page-note">A simple, secure way to continue your journey.</p>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
